@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             Title="Sobre">
+    
+       <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            
+            <Label 
+                Text="Sobre o Aplicativo"
+                FontFamily="Kalam"
+                FontSize="28"
+                HorizontalOptions="Center"
+                TextColor="{StaticResource Primary}" />
+            
+            <Frame 
+                BorderColor="{StaticResource Primary}"
+                CornerRadius="12"
+                Padding="15"
+                HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <Label 
+                        Text="Sistema de Reserva de Hotel" 
+                        FontSize="18" 
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center" />
+                    <BoxView HeightRequest="1" Color="LightGray" Margin="0,5" />
+                    <Label Text="Versão: 1.0" FontSize="14" />
+
+                    <Label Text="Desenvolvedor: Flaviane Machado" FontSize="14" />
+
+                    <Label Text="Instituição: ETEC / Centro Paula Souza" FontSize="14" />
+                    <Label Text="Curso: Técnico em Desenvolvimento de Sistemas" FontSize="14" />
+                    <Label Text="Componente: Desenvolvimento de Sistemas II" FontSize="14" />
+                    <Label Text="Ano de Desenvolvimento: 2026" FontSize="14" />
+                </VerticalStackLayout>
+            </Frame>
+         
+            <Frame 
+                BorderColor="LightGray"
+                CornerRadius="12"
+                Padding="15">
+                <VerticalStackLayout Spacing="8">
+                    <Label 
+                        Text="Descrição" 
+                        FontSize="16" 
+                        FontAttributes="Bold" />
+                    <Label 
+                        Text="Aplicativo desenvolvido como parte da atividade da Agenda 13 com o objetivo de explorar componentes de interface gráfica (.NET MAUI) como Stepper, DatePicker, Picker e data binding."
+                        FontSize="13"
+                        TextColor="Gray" />
+                </VerticalStackLayout>
+            </Frame>
+            
+            <Button 
+                Text="Voltar"
+                Clicked="Button_Clicked"
+                BackgroundColor="{StaticResource Primary}"
+                TextColor="White"
+                CornerRadius="8"
+                Margin="0,10,0,20" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
